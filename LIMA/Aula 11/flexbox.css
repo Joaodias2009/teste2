@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+     padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+display: flex;
+justify-content: space-between;
+/*justify-content: space-evenly; Adicione espaços iguais sem somar*/
+/*justify-content: space-around; Adicione espaços em volta somando os espaços internos*/
+/*justify-content: space-between; Adicione espaços entre os elementos*/
+gap: 100px;
+/*flex-wrap: nowrap;
+permite ou não que os elementos sejam jogados para baixo quando atingem o limite da tela*/
+height: 100vh;
+align-items: center;
+}
+
+.bloco1{
+    display: flex;
+    gap: 10px;
+}
+
+.item1{
+    height: 200px;
+    width: 200px;
+    background-color: goldenrod;
+}
+
+.item2{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(82, 82, 182);
+}
+.item3{
+
+    height: 200px;
+    width: 200px;
+    background-color: goldenrod;
+}

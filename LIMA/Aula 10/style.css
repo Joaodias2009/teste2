@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Vollkorn+SC:wght@400;600;700;900&display=swap');
+h1 {
+      font-family: "Vollkorn SC", serif;
+    color: brown;
+
+}
+p{
+    font-size: 30px;
+    /*font weigth define o peso da fonte ou o negrito*/
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

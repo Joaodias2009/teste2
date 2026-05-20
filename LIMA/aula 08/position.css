@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+
+
+.item1{
+    background-color: rgb(0, 82, 164);
+    width: 300px;
+    height: 300px;
+    /* duas medidas vertical depois horizontal*/
+     /* margin: 10px 20px;*/
+
+     /* Quatro medidas, sentido horario, começando do topo*/
+    margin: 10px;
+    padding: 10px;
+}
+
+    .item2{
+    background-color: rgb(255, 255, 255);
+    width: 300px;
+    height: 300px;
+    position: sticky;
+    left:300px;
+    bottom: 0px;    
+}
+
+  .item2{
+    background-color: rgb(255, 30, 30);
+    width: 300px;
+    height: 300px;
+}
